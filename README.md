@@ -8,6 +8,7 @@ I build AI-native products end-to-end, solo, with Claude Code: from product visi
 ---
  
 ### 🎈 WindXplorer - weather & navigation for balloon pilots
+[windxplorer.com](https://windxplorer.com)
 [app.windxplorer.com](https://app.windxplorer.com)
  
 - Winds aloft, soundings, windgrams and flight simulation for hot-air balloon pilots
@@ -15,8 +16,8 @@ I build AI-native products end-to-end, solo, with Claude Code: from product visi
 - **MCP server**: pilots query live wind data and their flights directly from Claude
 - iOS · Android · PWA — React · Firebase · Capacitor · Cloud Functions (europe-west9)
 
-Built by a pilot for pilots: French Champion 2018, member of the French national team.
- 
+Built by a pilot for pilots
+
 ### 🗣️ Mebby.app - Voice AI tutor *(in progress)*
 Private voice tutor for language practice — Kyutai STT/TTS + Claude, Expo / TypeScript, privacy-first (data kept on device).
  
